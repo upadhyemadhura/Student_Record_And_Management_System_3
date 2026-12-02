@@ -1,8 +1,8 @@
 # Student Record and Academic Management System – Unit 3
 
 **Project:** Modular Programming and Persistent Data Management  
-**Student:** Yash Devidas Gadikar  
-**PRN:** 2126UDSM1059  
+**Student:** Madhura Amit Upadhye   
+**PRN:** 2126UDSF1102 
 **Department:** Artificial Intelligence and Data Science (AI & DS)  
 **Language:** Python 3.x
 
@@ -48,6 +48,6 @@ The program creates and updates `students.json` in the same folder as the Python
 - The grade bands are sample bands because the assignment brief does not specify an official grading scale. Replace them if your instructor provides one.
 
 ## Student Details
-- **Name:** Yash Devidas Gadikar
-- **PRN:** 2126UDSM1059
+- **Name:** Madhura Amit Upadhye
+- **PRN:** 2126UDSF1102
 - **Department:** AI & DS
